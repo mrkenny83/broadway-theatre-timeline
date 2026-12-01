@@ -1,6 +1,6 @@
 {
   "source": "https://www.broadwaynowandnext.com/",
-  "last_updated": "2026-11-29T19:25:48Z",
+  "last_updated": "2026-12-01T00:09:44Z",
   "snapshot": "Automatically refreshed from Broadway Now & Next.",
   "theatres": [
     {
@@ -289,12 +289,6 @@
       "name": "Longacre",
       "address": "220 W 48th St",
       "shows": [
-        {
-          "title": "Two Strangers (Carry a Cake Across New York)",
-          "previews": "2025-11-01",
-          "opening": "2025-11-20",
-          "closing": "2026-11-29"
-        },
         {
           "title": "Three Days of Rain",
           "previews": "2027-01-30",
