@@ -1,6 +1,6 @@
 {
   "source": "https://www.broadwaynowandnext.com/",
-  "last_updated": "2026-12-08T22:28:47Z",
+  "last_updated": "2026-12-10T01:35:18Z",
   "snapshot": "Automatically refreshed from Broadway Now & Next.",
   "theatres": [
     {
@@ -114,6 +114,12 @@
           "previews": "2027-02-10",
           "opening": "2027-03-10",
           "closing": "2027-05-02"
+        },
+        {
+          "title": "Dreamgirls",
+          "previews": "2027-09-23",
+          "opening": "2027-10-21",
+          "closing": null
         }
       ]
     },
