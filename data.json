@@ -1,6 +1,6 @@
 {
   "source": "https://www.broadwaynowandnext.com/",
-  "last_updated": "2026-12-14T02:33:03Z",
+  "last_updated": "2026-12-15T08:47:02Z",
   "snapshot": "Automatically refreshed from Broadway Now & Next.",
   "theatres": [
     {
@@ -143,7 +143,7 @@
           "title": "Just in Time",
           "previews": "2025-03-31",
           "opening": "2025-04-26",
-          "closing": null
+          "closing": "2027-01-10"
         }
       ]
     },
